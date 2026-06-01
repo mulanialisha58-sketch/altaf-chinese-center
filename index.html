@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Altaf Chinese Center</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+width:100%;
+height:100%;
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
+url('images/banner.jpg');
+background-size:cover;
+background-position:center;
+z-index:-2;
+animation:zoomBg 15s infinite alternate;
+}
+
+@keyframes zoomBg{
+from{transform:scale(1);}
+to{transform:scale(1.1);}
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,.9);
+padding:15px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+border-bottom:2px solid #ff5e00;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:70px;
+height:70px;
+border-radius:50%;
+}
+
+.logo h2{
+color:#ffae00;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff5e00;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+background:rgba(0,0,0,.65);
+padding:40px;
+border-radius:20px;
+backdrop-filter:blur(6px);
+animation:fadeUp 1.5s;
+}
+
+.hero h1{
+font-size:65px;
+color:#ffae00;
+text-shadow:0 0 20px #ff4500;
+}
+
+.hero p{
+font-size:22px;
+margin:15px 0;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:#ff4500;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:bold;
+margin-top:15px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#ffae00;
+transform:scale(1.05);
+}
+
+section{
+padding:90px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:42px;
+margin-bottom:40px;
+color:#ffae00;
+}
+
+.about{
+background:rgba(255,255,255,.05);
+border-radius:20px;
+backdrop-filter:blur(5px);
+}
+
+.about p{
+font-size:18px;
+line-height:1.8;
+text-align:center;
+}
+
+.menu-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:30px;
+}
+
+.menu-box{
+background:rgba(255,255,255,.05);
+padding:25px;
+border-radius:20px;
+border:1px solid #ff4500;
+transition:.4s;
+}
+
+.menu-box:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #ff4500;
+}
+
+.menu-box h3{
+text-align:center;
+margin-bottom:20px;
+color:#ffae00;
+font-size:28px;
+}
+
+.menu-box ul{
+list-style:none;
+}
+
+.menu-box ul li{
+padding:10px 0;
+border-bottom:1px dashed rgba(255,255,255,.2);
+display:flex;
+justify-content:space-between;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+transition:.5s;
+border:3px solid #ff4500;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+.contact{
+text-align:center;
+background:rgba(255,255,255,.05);
+border-radius:20px;
+}
+
+.contact p{
+font-size:20px;
+margin:10px 0;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+z-index:999;
+}
+
+footer{
+padding:20px;
+text-align:center;
+background:#111;
+margin-top:50px;
+border-top:2px solid #ff4500;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+<img src="images/logo.png" alt="">
+<h2>Altaf Chinese Center</h2>
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+<h1>ALTAF CHINESE CENTER</h1>
+<p>Fresh Taste • Quality Food • Fast Service</p>
+<p>Mahud B.K, Pandharpur Road, Infront of Tanishaka Lodge</p>
+
+<a href="https://wa.me/919922521486 class="btn">
+Order On WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<p>
+Welcome to Altaf Chinese Center.
+We serve fresh, delicious and authentic Chinese food.
+Our mission is to provide quality food, hygienic cooking
+and best customer service at affordable prices.
+</p>
+
+</section>
+
+<section id="menu">
+
+<h2 class="section-title">Our Menu</h2>
+
+<div class="menu-container">
+
+<div class="menu-box">
+
+<h3>🍗 Non-Veg Special</h3>
+
+<ul>
+<li><span>Chicken Rice</span><span>₹70</span></li>
+<li><span>Chicken Noodles</span><span>₹70</span></li>
+<li><span>Triple Rice</span><span>₹100</span></li>
+<li><span>Triple Noodles</span><span>₹100</span></li>
+<li><span>1000 Rice</span><span>₹130</span></li>
+<li><span>1000 Noodles</span><span>₹130</span></li>
+<li><span>Chicken 65</span><span>₹80</span></li>
+<li><span>Chicken Lollipop</span><span>₹100</span></li>
+<li><span>Chicken Soup</span><span>₹30</span></li>
+<li><span>Chicken Manchurian</span><span>₹150</span></li>
+</ul>
+
+</div>
+
+<div class="menu-box">
+
+<h3>🥬 Veg Special</h3>
+
+<ul>
+<li><span>Veg Rice</span><span>₹70</span></li>
+<li><span>Veg Noodles</span><span>₹70</span></li>
+<li><span>Veg Triple Rice</span><span>₹100</span></li>
+<li><span>Veg Triple Noodles</span><span>₹100</span></li>
+<li><span>Veg 1000 Rice</span><span>₹130</span></li>
+<li><span>Veg 1000 Noodles</span><span>₹130</span></li>
+<li><span>Veg Soup</span><span>₹30</span></li>
+<li><span>Veg Manchurian</span><span>₹70</span></li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="section-title">Food Gallery</h2>
+
+<div class="gallery">
+
+<img src="images/noodles.jpg">
+<img src="images/lollipop.jpg">
+<img src="images/dishes.jpg">
+<img src="images/signboard.jpg">
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<p>📍 Mahud B.K, Pandharpur Road, Infront of Tanishaka Lodge</p>
+
+<p>📞 9922521486</p>
+
+<p>🕒 Open Daily</p>
+
+<p>🍜 Taste The Real Flavor Of Chinese Cuisine</p>
+
+<a href="https://wa.me/919922521486" class="btn">
+Order Now
+</a>
+
+</section>
+
+<footer>
+
+ Altaf Chinese Center | All Rights Reserved
+
+</footer>
+
+<a href="https://wa.me/919922521486" class="whatsapp">
+WhatsApp Order
+</a>
+
+</body>
+</html>
